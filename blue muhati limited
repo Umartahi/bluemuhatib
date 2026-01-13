@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Blue Muhatib Limited</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background: #003366;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header img {
+    max-width: 120px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+nav {
+    background: #0059b3;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(to right, #004080, #0066cc);
+    color: white;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+section {
+    padding: 50px 10%;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10
+Hi
